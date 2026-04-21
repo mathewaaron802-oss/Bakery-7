@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moms - Bakery 7</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        .font-cursive {
+            font-family: 'Great Vibes', cursive;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-[#FAF8F5] text-gray-700">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo -->
+                <div class="text-2xl">
+                    <svg class="w-8 h-8 mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                        <path
+                            d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414l.707-.707a1 1 0 011.413 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 16.464A1 1 0 106.465 15.05l-.707-.707a1 1 0 00-1.414 1.414l.707.707zm1.414-10.607a1 1 0 010-1.414l.707-.707a1 1 0 011.414 1.414l-.707.707a1 1 0 01-1.414 0zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z">
+                        </path>
+                    </svg>
+                </div>
+                <!-- Nav -->
+                <nav class="hidden md:flex space-x-8 text-xs uppercase tracking-widest">
+                    <a href="#" class="text-amber-700 font-semibold">Home</a>
+                    <a href="#" class="hover:text-amber-700">Pages</a>
+                    <a href="#" class="hover:text-amber-700">Portfolio</a>
+                    <a href="#" class="hover:text-amber-700">Shop</a>
+                    <a href="#" class="hover:text-amber-700">Blog</a>
+                    <a href="#" class="hover:text-amber-700">Elements</a>
+                </nav>
+                <!-- Icons -->
+                <div class="flex space-x-4">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                    </svg>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
+
+        <!-- Hero Section -->
+        <section class="relative">
+            <img src="https://sugarspunrun.com/wp-content/uploads/2022/04/Best-Chocolate-Cupcakes-3-of-6.jpg"
+                alt="Macarons" class="w-full h-[500px] object-cover">
+            <div class="absolute inset-0 bg-black bg-opacity-10 flex flex-col justify-center items-center text-white">
+                <h1 class="font-cursive text-7xl md:text-8xl">Nestasia heaven</h1>
+                <button
+                    class="mt-4 border border-white px-6 py-2 text-xs uppercase tracking-widest hover:bg-white hover:text-black transition">Discover</button>
+            </div>
+        </section>
+
+        <!-- 3 Column Products -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <!-- Card 1 -->
+            <div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCMStP9dvxQf0K4Z8NQ6WCidGKvAx32jUrhA&s"
+                    alt="Cream Cakes" class="w-full h-64 object-cover mb-4">
+                <h3 class="uppercase text-sm font-semibold tracking-widest">Cream Cakes</h3>
+                <p class="text-xs text-gray-500 mt-2 px-4">Chocolate with cream cake is a rich, moist chocolate sponge
+                    layered with light, fluffy cream, offering a decadent yet airy dessert experience.
+                </p>
+                <a href="#" class="text-xs uppercase mt-3 inline-block border-b border-gray-400 hover:border-black">Find
+                    More</a>
+            </div>
+            <!-- Card 2 -->
+            <div>
+                <img src="https://www.savoryspiceshop.com/cdn/shop/articles/maple-cupcakes-with-smoked-sugar-frosting-1192.jpg?v=1760566768"
+                    alt="Sugar Flavour" class="w-full h-64 object-cover mb-4">
+                <h3 class="uppercase text-sm font-semibold tracking-widest">Sugar Flavour</h3>
+                <p class="text-xs text-gray-500 mt-2 px-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor.</p>
+                <a href="#" class="text-xs uppercase mt-3 inline-block border-b border-gray-400 hover:border-black">Find
+                    More</a>
+            </div>
+            <!-- Card 3 -->
+            <div>
+                <img src="https://www.adashofmegnut.com/wp-content/uploads/2018/04/Mini-Blueberry-Tarts-2.jpg"
+                    alt="Blueberry Tart" class="w-full h-64 object-cover mb-4">
+                <h3 class="uppercase text-sm font-semibold tracking-widest">Blueberry Tart</h3>
+                <p class="text-xs text-gray-500 mt-2 px-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor.</p>
+                <a href="#" class="text-xs uppercase mt-3 inline-block border-b border-gray-400 hover:border-black">Find
+                    More</a>
+            </div>
+        </section>
+
+        <!-- Daily Offers Banner -->
+        <section class="relative">
+            <img src="https://www.lolas.co.uk/cdn/shop/files/WTP_Bottom_Banner_Deskptop.png?v=1775748836"
+                alt="Daily Offers" class="w-full h-96 object-cover">
+            <div class="absolute inset-0 flex flex-col justify-center items-end text-right p-12 md:p-24">
+                <h2 class="text-3xl uppercase tracking-wider">Daily Offers</h2>
+                <p class="text-xs text-gray-600 mt-2 max-w-xs">Commodo viverra maecenas accumsan, lacus vel facilisis
+                    volutpat est velit egestas dui id ornare.</p>
+                <button
+                    class="mt-4 bg-amber-200 text-amber-900 px-6 py-2 text-xs uppercase tracking-widest hover:bg-amber-300 transition">Read
+                    More</button>
+            </div>
+        </section>
+
+        <!-- Cups of Cuteness -->
+        <section class="text-center">
+            <p class="font-cursive text-2xl text-amber-800">best deals for you</p>
+            <h2 class="text-3xl uppercase tracking-widest mb-2">Cups of Cuteness</h2>
+            <p class="text-xs text-gray-500 max-w-2xl mx-auto mb-10">Imperdiet nulla malesuada pellentesque elit eget
+                gravida cum sociis natoque penatibus et magnis dis parturient montes nascetur ridiculus mus mauris
+                vitae.</p>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-10">
+                <!-- Product Item: repeat this block 8 times -->
+                <div class="text-center">
+                    <img src="https://healthylittlepeach.com/wp-content/uploads/2020/07/1K0A7446-933x1024.jpg"
+                        alt="Eclair Cup" class="w-full h-48 object-cover mb-3">
+                    <h4 class="uppercase text-xs font-semibold">Eclair Cup</h4>
+                    <p class="text-xs text-gray-500">Cupcakes, Truffles, Chocolate</p>
+                    <p class="text-xs mt-1">$15</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://mymessykitchenn.com/wp-content/uploads/2023/09/IMG_9771-scaled.jpg"
+                        alt="Cream Cookies" class="w-full h-48 object-cover mb-3">
+                    <h4 class="uppercase text-xs font-semibold">Cream Cookies</h4>
+                    <p class="text-xs text-gray-500">Cupcakes, Truffles, Chocolate</p>
+                    <p class="text-xs mt-1">$15</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://tornadoughalli.com/wp-content/uploads/2017/02/Carrot-Cake-Cookie-Cups1.jpg"
+                        alt="Ginger Snap" class="w-full h-48 object-cover mb-3">
+                    <h4 class="uppercase text-xs font-semibold">Ginger Snap</h4>
+                    <p class="text-xs text-gray-500">Cupcakes, Truffles, Chocolate</p>
+                    <p class="text-xs mt-1">$15</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh45xv6lW_VLOsr2az4wMPGXKk822--_JODA&s"
+                        alt="Chocochip Cookie" class="w-full h-48 object-cover mb-3">
+                    <h4 class="uppercase text-xs font-semibold">Chocochip Cookie</h4>
+                    <p class="text-xs text-gray-500">Cupcakes, Truffles, Chocolate</p>
+                    <p class="text-xs mt-1">$15</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://i.ytimg.com/vi/BUGu8L9Bs48/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCGlL2lNQjTERs2NnaQ_ZkyzPjREQ"
+                        alt="Raspberry Bun" class="w-full h-48 object-cover mb-3">
+                    <h4 class="uppercase text-xs font-semibold">Raspberry Bun</h4>
+                    <p class="text-xs text-gray-500">Cupcakes, Truffles, Chocolate</p>
+                    <p class="text-xs mt-1">$15</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://www.seriouseats.com/thmb/XDzPFaDUc15zYN9ttXGvrLci0ic=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/20240522-SEA-FruitTart-AmandaSuarez-05-011c6b8fb4d24b56b0b0a2f27e32804c.jpg"
+                        alt="Fruit Tart" class="w-full h-48 object-cover mb-3">
+                    <h4 class="uppercase text-xs font-semibold">Fruit Tart</h4>
+                    <p class="text-xs text-gray-500">Cupcakes, Truffles, Chocolate</p>
+                    <p class="text-xs mt-1">$15</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://www.shutterstock.com/image-photo/crunchy-pistachio-kunafa-wafer-rolls-600w-2688418557.jpg"
+                        alt="Chocolate Crunch" class="w-full h-48 object-cover mb-3">
+                    <h4 class="uppercase text-xs font-semibold">Chocolate Crunch</h4>
+                    <p class="text-xs text-gray-500">Cupcakes, Truffles, Chocolate</p>
+                    <p class="text-xs mt-1">$15</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://images.getrecipekit.com/20250219142809-Custard-Buns-DFJFEvhxkNx.png?aspect_ratio=1:1&quality=90&"
+                        alt="Custard Bun" class="w-full h-48 object-cover mb-3">
+                    <h4 class="uppercase text-xs font-semibold">Custard Bun</h4>
+                    <p class="text-xs text-gray-500">Cupcakes, Truffles, Chocolate</p>
+                    <p class="text-xs mt-1">$15</p>
+                </div>
+            </div>
+        </section>
+
+
+    <!-- Birthday Cups Banner -->
+    <section class="relative">
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/057/201/445/small/sweet-birthday-cupcake-with-candle-glowing-brightly-against-a-red-background-surrounded-by-colorful-sprinkles-photo.jpeg" alt="Birthday Cups" class="w-full h-96 object-cover">
+      <div class="absolute inset-0 flex flex-col justify-center items-start text-left p-12 md:p-24 bg-black bg-opacity-10">
+        <h2 class="text-3xl uppercase tracking-wider text-white">Birthday Cups</h2>
+        <p class="text-xs text-gray-200 mt-2 max-w-xs">Pellentesque massa vitae sed blandit libero, volutpat sed cras ornare arcu dui vivamus arcu felis bibendum ut.</p>
+        <button class="mt-4 bg-amber-200 text-amber-900 px-6 py-2 text-xs uppercase tracking-widest hover:bg-amber-300 transition">Read More</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Icons -->
+  <footer class="py-12">
+    <div class="flex justify-center space-x-4">
+      <div class="w-3 h-3 border border-gray-400 rotate-45"></div>
+      <div class="w-3 h-3 border border-gray-400 rotate-45 bg-gray-400"></div>
+      <div class="w-3 h-3 border border-gray-400 rotate-45"></div>
+      <div class="w-3 h-3 border border-gray-400 rotate-45"></div>
+      <div class="w-3 h-3 border border-gray-400 rotate-45"></div>
+    </div>
+  </footer>
+
+</body>
+</html>
